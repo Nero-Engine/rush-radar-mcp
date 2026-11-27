@@ -1,5 +1,7 @@
 # Rush Radar: Where New Demand Is Opening
 
+[![Rush Radar: Where New Demand Is Opening MCP connector](https://glama.ai/mcp/connectors/io.github.Nero-Engine/rush-radar/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nero-Engine/rush-radar)
+
 Daily radar of new doors for tool builders: rising tools, MCP, x402, launches. 3 free checks a day.
 
 **Endpoint:** `https://rush-radar.nerolabs.workers.dev/mcp` (MCP, Streamable HTTP)
@@ -22,6 +24,7 @@ Daily radar of new doors for tool builders: rising tools, MCP, x402, launches. 3
 - **Claude (web or desktop):** Settings, Connectors, Add custom connector, paste the endpoint.
 - **ChatGPT:** Settings, Apps and connectors, Advanced settings, switch on Developer mode, then Create, paste the endpoint, No authentication.
 - **Claude Code:** `claude mcp add --transport http rush-radar https://rush-radar.nerolabs.workers.dev/mcp`
+- **Cline:** add `"rush-radar": { "type": "streamableHttp", "url": "https://rush-radar.nerolabs.workers.dev/mcp" }` under `mcpServers` in cline_mcp_settings.json (see llms-install.md).
 - **Gemini CLI:** `gemini extensions install https://github.com/Nero-Engine/rush-radar-mcp`
 - **Cursor, VS Code, Windsurf and others:**
 
