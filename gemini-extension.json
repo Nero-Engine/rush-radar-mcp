@@ -1,0 +1,12 @@
+{
+  "name": "rush-radar",
+  "version": "0.4.0",
+  "description": "Daily radar of new doors for tool builders: rising tools, MCP, x402, launches. 3 free checks a day.",
+  "mcpServers": {
+    "rush-radar": {
+      "httpUrl": "https://rush-radar.nerolabs.workers.dev/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

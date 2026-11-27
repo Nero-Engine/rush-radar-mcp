@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Nero-Engine/rush-radar",
+  "title": "Rush Radar: Where New Demand Is Opening",
+  "description": "Daily radar of new doors for tool builders: rising tools, MCP, x402, launches. 3 free checks a day.",
+  "version": "0.4.0",
+  "repository": {
+    "url": "https://github.com/Nero-Engine/rush-radar-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://rush-radar.nerolabs.workers.dev/docs",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rush-radar.nerolabs.workers.dev/mcp"
+    }
+  ]
+}
